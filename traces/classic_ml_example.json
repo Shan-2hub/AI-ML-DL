@@ -1,0 +1,1 @@
+{"run_id":"svm-demo-001","model":"tfidf_svm","event":"prediction","input":"The payment page returns an error","prediction":"bug","features":["payment","page","error"],"latency_ms":0.371,"seed":42}

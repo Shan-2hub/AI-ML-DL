@@ -1,0 +1,1 @@
+Evaluation artifacts from the measured assessment runs. The LLM record uses the completed run's post-evaluation provider token counts. It is a historical run snapshot, not a promise of identical future API pricing or latency.

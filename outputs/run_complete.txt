@@ -1,0 +1,1 @@
+Local pipeline completed. See outputs/, confusion_matrices/ and traces/ for evaluation evidence.

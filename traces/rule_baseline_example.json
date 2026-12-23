@@ -1,0 +1,1 @@
+{"run_id":"rule-demo-001","model":"rule_based","event":"prediction","input":"I was charged twice for my invoice","matched_rule":"billing_regex","prediction":"billing","latency_ms":0.004,"seed":42}

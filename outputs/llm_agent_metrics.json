@@ -1,0 +1,13 @@
+{
+  "model": "llm_agent",
+  "accuracy": 1.0,
+  "macro_f1": 1.0,
+  "ms_per_item": 2265.624,
+  "p95_ms": 2819.828,
+  "usd_per_1k": 0.050765,
+  "cost_basis": "measured usage tokens",
+  "api_calls": 240,
+  "input_tokens": 28856,
+  "output_tokens": 2939,
+  "actual_usd_per_1k": 0.050765
+}

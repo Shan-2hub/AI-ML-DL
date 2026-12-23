@@ -1,0 +1,1 @@
+Structured example traces for the rule baseline, classical model and neural model. Per-item evaluation traces are generated locally when the corresponding scripts run. The LLM is opt-in and generates a trace when run with OPENAI_API_KEY configured.
