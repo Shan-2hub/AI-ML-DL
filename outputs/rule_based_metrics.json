@@ -1,1 +1,11 @@
-{"model":"rule_based","accuracy":0.7833,"macro_f1":0.7825,"ms_per_item":0.004,"p95_ms":0.007,"usd_per_1k":0.0,"cost_basis":"local compute; $0 API cost","rule_count":3,"tuning_minutes":25}
+{
+  "model": "rule_based",
+  "accuracy": 0.7833,
+  "macro_f1": 0.7825,
+  "ms_per_item": 0.004,
+  "p95_ms": 0.007,
+  "usd_per_1k": 0.0,
+  "cost_basis": "local compute; $0 API cost",
+  "rule_count": 3,
+  "tuning_minutes": 25
+}

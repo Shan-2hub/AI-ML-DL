@@ -1,0 +1,607 @@
+{
+  "model": "pytorch_embeddingbag",
+  "seed": 42,
+  "samples": 120,
+  "predictions": [
+    {
+      "actual": "billing",
+      "predicted": "billing",
+      "latency_ms": 0.41
+    },
+    {
+      "actual": "billing",
+      "predicted": "billing",
+      "latency_ms": 0.163
+    },
+    {
+      "actual": "bug",
+      "predicted": "bug",
+      "latency_ms": 0.124
+    },
+    {
+      "actual": "how-to",
+      "predicted": "how-to",
+      "latency_ms": 0.134
+    },
+    {
+      "actual": "bug",
+      "predicted": "bug",
+      "latency_ms": 0.115
+    },
+    {
+      "actual": "bug",
+      "predicted": "bug",
+      "latency_ms": 0.11
+    },
+    {
+      "actual": "bug",
+      "predicted": "bug",
+      "latency_ms": 0.108
+    },
+    {
+      "actual": "bug",
+      "predicted": "bug",
+      "latency_ms": 0.11
+    },
+    {
+      "actual": "how-to",
+      "predicted": "how-to",
+      "latency_ms": 0.11
+    },
+    {
+      "actual": "billing",
+      "predicted": "billing",
+      "latency_ms": 0.106
+    },
+    {
+      "actual": "billing",
+      "predicted": "billing",
+      "latency_ms": 0.104
+    },
+    {
+      "actual": "how-to",
+      "predicted": "how-to",
+      "latency_ms": 0.104
+    },
+    {
+      "actual": "how-to",
+      "predicted": "how-to",
+      "latency_ms": 0.108
+    },
+    {
+      "actual": "billing",
+      "predicted": "billing",
+      "latency_ms": 0.103
+    },
+    {
+      "actual": "billing",
+      "predicted": "billing",
+      "latency_ms": 0.101
+    },
+    {
+      "actual": "billing",
+      "predicted": "billing",
+      "latency_ms": 0.102
+    },
+    {
+      "actual": "how-to",
+      "predicted": "how-to",
+      "latency_ms": 0.102
+    },
+    {
+      "actual": "how-to",
+      "predicted": "how-to",
+      "latency_ms": 0.1
+    },
+    {
+      "actual": "bug",
+      "predicted": "bug",
+      "latency_ms": 0.103
+    },
+    {
+      "actual": "bug",
+      "predicted": "bug",
+      "latency_ms": 0.11
+    },
+    {
+      "actual": "billing",
+      "predicted": "billing",
+      "latency_ms": 0.104
+    },
+    {
+      "actual": "bug",
+      "predicted": "bug",
+      "latency_ms": 0.102
+    },
+    {
+      "actual": "how-to",
+      "predicted": "how-to",
+      "latency_ms": 0.104
+    },
+    {
+      "actual": "bug",
+      "predicted": "bug",
+      "latency_ms": 0.105
+    },
+    {
+      "actual": "how-to",
+      "predicted": "how-to",
+      "latency_ms": 0.101
+    },
+    {
+      "actual": "how-to",
+      "predicted": "how-to",
+      "latency_ms": 0.099
+    },
+    {
+      "actual": "how-to",
+      "predicted": "how-to",
+      "latency_ms": 0.099
+    },
+    {
+      "actual": "billing",
+      "predicted": "billing",
+      "latency_ms": 0.099
+    },
+    {
+      "actual": "how-to",
+      "predicted": "how-to",
+      "latency_ms": 0.099
+    },
+    {
+      "actual": "how-to",
+      "predicted": "how-to",
+      "latency_ms": 0.099
+    },
+    {
+      "actual": "bug",
+      "predicted": "bug",
+      "latency_ms": 0.1
+    },
+    {
+      "actual": "bug",
+      "predicted": "bug",
+      "latency_ms": 0.104
+    },
+    {
+      "actual": "billing",
+      "predicted": "billing",
+      "latency_ms": 0.104
+    },
+    {
+      "actual": "bug",
+      "predicted": "bug",
+      "latency_ms": 0.102
+    },
+    {
+      "actual": "billing",
+      "predicted": "billing",
+      "latency_ms": 0.099
+    },
+    {
+      "actual": "how-to",
+      "predicted": "how-to",
+      "latency_ms": 0.099
+    },
+    {
+      "actual": "billing",
+      "predicted": "billing",
+      "latency_ms": 0.098
+    },
+    {
+      "actual": "bug",
+      "predicted": "bug",
+      "latency_ms": 0.097
+    },
+    {
+      "actual": "how-to",
+      "predicted": "how-to",
+      "latency_ms": 0.098
+    },
+    {
+      "actual": "bug",
+      "predicted": "bug",
+      "latency_ms": 0.111
+    },
+    {
+      "actual": "bug",
+      "predicted": "bug",
+      "latency_ms": 0.102
+    },
+    {
+      "actual": "billing",
+      "predicted": "billing",
+      "latency_ms": 0.104
+    },
+    {
+      "actual": "billing",
+      "predicted": "billing",
+      "latency_ms": 0.101
+    },
+    {
+      "actual": "bug",
+      "predicted": "bug",
+      "latency_ms": 0.102
+    },
+    {
+      "actual": "billing",
+      "predicted": "billing",
+      "latency_ms": 0.101
+    },
+    {
+      "actual": "how-to",
+      "predicted": "how-to",
+      "latency_ms": 0.097
+    },
+    {
+      "actual": "billing",
+      "predicted": "billing",
+      "latency_ms": 0.1
+    },
+    {
+      "actual": "billing",
+      "predicted": "billing",
+      "latency_ms": 0.1
+    },
+    {
+      "actual": "billing",
+      "predicted": "billing",
+      "latency_ms": 0.099
+    },
+    {
+      "actual": "how-to",
+      "predicted": "how-to",
+      "latency_ms": 0.098
+    },
+    {
+      "actual": "bug",
+      "predicted": "bug",
+      "latency_ms": 0.099
+    },
+    {
+      "actual": "bug",
+      "predicted": "bug",
+      "latency_ms": 0.102
+    },
+    {
+      "actual": "billing",
+      "predicted": "billing",
+      "latency_ms": 0.099
+    },
+    {
+      "actual": "how-to",
+      "predicted": "how-to",
+      "latency_ms": 0.101
+    },
+    {
+      "actual": "billing",
+      "predicted": "billing",
+      "latency_ms": 0.101
+    },
+    {
+      "actual": "how-to",
+      "predicted": "how-to",
+      "latency_ms": 0.099
+    },
+    {
+      "actual": "how-to",
+      "predicted": "how-to",
+      "latency_ms": 0.099
+    },
+    {
+      "actual": "bug",
+      "predicted": "bug",
+      "latency_ms": 0.1
+    },
+    {
+      "actual": "bug",
+      "predicted": "bug",
+      "latency_ms": 0.099
+    },
+    {
+      "actual": "bug",
+      "predicted": "bug",
+      "latency_ms": 0.111
+    },
+    {
+      "actual": "billing",
+      "predicted": "billing",
+      "latency_ms": 0.1
+    },
+    {
+      "actual": "bug",
+      "predicted": "bug",
+      "latency_ms": 0.105
+    },
+    {
+      "actual": "bug",
+      "predicted": "bug",
+      "latency_ms": 0.1
+    },
+    {
+      "actual": "how-to",
+      "predicted": "how-to",
+      "latency_ms": 0.099
+    },
+    {
+      "actual": "how-to",
+      "predicted": "how-to",
+      "latency_ms": 0.099
+    },
+    {
+      "actual": "how-to",
+      "predicted": "how-to",
+      "latency_ms": 0.099
+    },
+    {
+      "actual": "billing",
+      "predicted": "billing",
+      "latency_ms": 0.1
+    },
+    {
+      "actual": "how-to",
+      "predicted": "how-to",
+      "latency_ms": 0.098
+    },
+    {
+      "actual": "bug",
+      "predicted": "bug",
+      "latency_ms": 0.1
+    },
+    {
+      "actual": "how-to",
+      "predicted": "how-to",
+      "latency_ms": 0.1
+    },
+    {
+      "actual": "bug",
+      "predicted": "bug",
+      "latency_ms": 0.099
+    },
+    {
+      "actual": "how-to",
+      "predicted": "how-to",
+      "latency_ms": 0.109
+    },
+    {
+      "actual": "bug",
+      "predicted": "bug",
+      "latency_ms": 0.1
+    },
+    {
+      "actual": "bug",
+      "predicted": "bug",
+      "latency_ms": 0.1
+    },
+    {
+      "actual": "how-to",
+      "predicted": "how-to",
+      "latency_ms": 0.104
+    },
+    {
+      "actual": "billing",
+      "predicted": "billing",
+      "latency_ms": 0.099
+    },
+    {
+      "actual": "how-to",
+      "predicted": "how-to",
+      "latency_ms": 0.099
+    },
+    {
+      "actual": "billing",
+      "predicted": "billing",
+      "latency_ms": 0.101
+    },
+    {
+      "actual": "how-to",
+      "predicted": "how-to",
+      "latency_ms": 0.119
+    },
+    {
+      "actual": "how-to",
+      "predicted": "how-to",
+      "latency_ms": 0.115
+    },
+    {
+      "actual": "bug",
+      "predicted": "bug",
+      "latency_ms": 0.157
+    },
+    {
+      "actual": "billing",
+      "predicted": "billing",
+      "latency_ms": 0.269
+    },
+    {
+      "actual": "bug",
+      "predicted": "bug",
+      "latency_ms": 0.229
+    },
+    {
+      "actual": "billing",
+      "predicted": "billing",
+      "latency_ms": 0.184
+    },
+    {
+      "actual": "bug",
+      "predicted": "bug",
+      "latency_ms": 0.117
+    },
+    {
+      "actual": "billing",
+      "predicted": "billing",
+      "latency_ms": 0.091
+    },
+    {
+      "actual": "billing",
+      "predicted": "billing",
+      "latency_ms": 0.094
+    },
+    {
+      "actual": "how-to",
+      "predicted": "how-to",
+      "latency_ms": 0.114
+    },
+    {
+      "actual": "billing",
+      "predicted": "billing",
+      "latency_ms": 0.106
+    },
+    {
+      "actual": "billing",
+      "predicted": "billing",
+      "latency_ms": 0.1
+    },
+    {
+      "actual": "bug",
+      "predicted": "bug",
+      "latency_ms": 0.102
+    },
+    {
+      "actual": "bug",
+      "predicted": "bug",
+      "latency_ms": 0.099
+    },
+    {
+      "actual": "how-to",
+      "predicted": "how-to",
+      "latency_ms": 0.098
+    },
+    {
+      "actual": "bug",
+      "predicted": "bug",
+      "latency_ms": 0.1
+    },
+    {
+      "actual": "how-to",
+      "predicted": "how-to",
+      "latency_ms": 0.099
+    },
+    {
+      "actual": "how-to",
+      "predicted": "how-to",
+      "latency_ms": 0.1
+    },
+    {
+      "actual": "bug",
+      "predicted": "bug",
+      "latency_ms": 0.098
+    },
+    {
+      "actual": "billing",
+      "predicted": "billing",
+      "latency_ms": 0.103
+    },
+    {
+      "actual": "how-to",
+      "predicted": "how-to",
+      "latency_ms": 0.1
+    },
+    {
+      "actual": "billing",
+      "predicted": "billing",
+      "latency_ms": 0.097
+    },
+    {
+      "actual": "bug",
+      "predicted": "bug",
+      "latency_ms": 0.099
+    },
+    {
+      "actual": "how-to",
+      "predicted": "how-to",
+      "latency_ms": 0.105
+    },
+    {
+      "actual": "bug",
+      "predicted": "bug",
+      "latency_ms": 0.102
+    },
+    {
+      "actual": "billing",
+      "predicted": "billing",
+      "latency_ms": 0.098
+    },
+    {
+      "actual": "bug",
+      "predicted": "bug",
+      "latency_ms": 0.097
+    },
+    {
+      "actual": "billing",
+      "predicted": "billing",
+      "latency_ms": 0.098
+    },
+    {
+      "actual": "billing",
+      "predicted": "billing",
+      "latency_ms": 0.096
+    },
+    {
+      "actual": "how-to",
+      "predicted": "how-to",
+      "latency_ms": 0.102
+    },
+    {
+      "actual": "bug",
+      "predicted": "bug",
+      "latency_ms": 0.103
+    },
+    {
+      "actual": "billing",
+      "predicted": "billing",
+      "latency_ms": 0.106
+    },
+    {
+      "actual": "billing",
+      "predicted": "billing",
+      "latency_ms": 0.1
+    },
+    {
+      "actual": "bug",
+      "predicted": "bug",
+      "latency_ms": 0.1
+    },
+    {
+      "actual": "billing",
+      "predicted": "billing",
+      "latency_ms": 0.099
+    },
+    {
+      "actual": "bug",
+      "predicted": "bug",
+      "latency_ms": 0.101
+    },
+    {
+      "actual": "billing",
+      "predicted": "billing",
+      "latency_ms": 0.099
+    },
+    {
+      "actual": "how-to",
+      "predicted": "how-to",
+      "latency_ms": 0.1
+    },
+    {
+      "actual": "billing",
+      "predicted": "billing",
+      "latency_ms": 0.099
+    },
+    {
+      "actual": "how-to",
+      "predicted": "how-to",
+      "latency_ms": 0.11
+    },
+    {
+      "actual": "how-to",
+      "predicted": "how-to",
+      "latency_ms": 0.103
+    },
+    {
+      "actual": "how-to",
+      "predicted": "how-to",
+      "latency_ms": 0.103
+    }
+  ]
+}

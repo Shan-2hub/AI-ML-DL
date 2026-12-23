@@ -1,0 +1,9 @@
+              precision    recall  f1-score   support
+
+     billing       1.00      0.82      0.90        40
+         bug       1.00      0.53      0.69        40
+      how-to       0.61      1.00      0.75        40
+
+    accuracy                           0.78       120
+   macro avg       0.87      0.78      0.78       120
+weighted avg       0.87      0.78      0.78       120

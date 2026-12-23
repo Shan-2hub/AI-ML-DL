@@ -1,1 +1,9 @@
-{"model":"tfidf_svm","accuracy":1.0,"macro_f1":1.0,"ms_per_item":0.371,"p95_ms":0.512,"usd_per_1k":0.0,"cost_basis":"local compute; $0 API cost"}
+{
+  "model": "tfidf_svm",
+  "accuracy": 1.0,
+  "macro_f1": 1.0,
+  "ms_per_item": 0.429,
+  "p95_ms": 0.899,
+  "usd_per_1k": 0.0,
+  "cost_basis": "local compute; $0 API cost"
+}

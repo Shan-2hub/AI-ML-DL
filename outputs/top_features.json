@@ -1,5 +1,32 @@
 {
-  "billing":["payment","was","invoice","this","refund","fee","charge","billing"],
-  "bug":["the","error","button","app","page","does","not working","are not"],
-  "how-to":["how","can","how do","do","where","is the","what","how to"]
+  "billing": [
+    "payment",
+    "was",
+    "invoice",
+    "this",
+    "refund",
+    "fee",
+    "charge",
+    "billing"
+  ],
+  "bug": [
+    "the",
+    "error",
+    "button",
+    "app",
+    "page",
+    "does",
+    "not working",
+    "are not"
+  ],
+  "how-to": [
+    "how",
+    "can",
+    "how do",
+    "do",
+    "where",
+    "is the",
+    "what",
+    "how to"
+  ]
 }

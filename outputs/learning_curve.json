@@ -1,5 +1,17 @@
 [
-  {"labels":100,"accuracy":0.975,"training_seconds":0.047},
-  {"labels":200,"accuracy":1.0,"training_seconds":0.069},
-  {"labels":400,"accuracy":1.0,"training_seconds":0.126}
+  {
+    "labels": 100,
+    "accuracy": 0.9583,
+    "training_seconds": 0.054
+  },
+  {
+    "labels": 200,
+    "accuracy": 1.0,
+    "training_seconds": 0.068
+  },
+  {
+    "labels": 400,
+    "accuracy": 1.0,
+    "training_seconds": 0.136
+  }
 ]

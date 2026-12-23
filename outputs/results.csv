@@ -1,5 +1,5 @@
-model,accuracy,macro_f1,ms_per_item,p95_ms,usd_per_1k,cost_basis
-rule_based,0.7833,0.7825,0.004,0.007,0,local compute; $0 API cost
-tfidf_svm,1.0,1.0,0.371,0.512,0,local compute; $0 API cost
-pytorch_embeddingbag,1.0,1.0,0.111,0.161,0,local compute; $0 API cost
-llm_agent,1.0,1.0,2265.624,2819.828,0.050765,measured usage tokens
+model,accuracy,macro_f1,ms_per_item,p95_ms,usd_per_1k,cost_basis,api_calls,input_tokens,output_tokens,actual_usd_per_1k,training_seconds,rule_count,tuning_minutes
+llm_agent,1.0,1.0,2265.624,2819.828,0.050765,measured usage tokens,240.0,28856.0,2939.0,0.050765,,,
+pytorch_embeddingbag,1.0,1.0,0.109,0.135,0.0,local compute; $0 API cost,,,,,0.189,,
+rule_based,0.7833,0.7825,0.004,0.007,0.0,local compute; $0 API cost,,,,,,3.0,25.0
+tfidf_svm,1.0,1.0,0.429,0.899,0.0,local compute; $0 API cost,,,,,,,
